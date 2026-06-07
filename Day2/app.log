@@ -1,0 +1,8 @@
+2026-06-06T13:28:50+03:00 -- info -- Processing Transactions User Ali transaction with value -20, User Ali transaction with value -30, User Ali transaction with value -50, User Ali transaction with value -100, User Ali transaction with value -100, User Menna transaction with value -100...
+2026-06-06T13:28:50+03:00 -- info -- User Ali transaction with value -20 was a success!
+2026-06-06T13:28:50+03:00 -- info -- User Ali transaction with value -30 was a success!
+2026-06-06T13:28:50+03:00 -- info -- User Ali transaction with value -50 was a success!
+2026-06-06T13:28:50+03:00 -- info -- User Ali transaction with value -100 was a success!
+2026-06-06T13:28:50+03:00 -- warning -- Ali has 0 balance
+2026-06-06T13:28:50+03:00 -- error -- User Ali transaction with value -100 failed with message Not Enough Balance!
+2026-06-06T13:28:50+03:00 -- error -- User Menna transaction with value -100 failed with message User Menna is not in the Bank's DB
