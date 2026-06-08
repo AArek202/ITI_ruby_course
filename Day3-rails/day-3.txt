@@ -1,4 +1,0 @@
-Follow https://guides.rubyonrails.org/getting_started.html
-
-Until finishing https://guides.rubyonrails.org/getting_started.html#showing-links-for-authenticated-users-only
-

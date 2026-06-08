@@ -24,6 +24,30 @@
   </head>
 
   <body>
-    <%= yield %>
+
+    <header style="padding: 10px; border-bottom: 1px solid #ddd;">
+      <h2>📚 Articles App</h2>
+
+      <nav>
+        <%= link_to "Home", root_path %> |
+        <%= link_to "Articles", articles_path %> |
+
+        <% if user_signed_in? %>
+          <%= link_to "New Article", new_article_path %> |
+          <strong><%= current_user.email %></strong> |
+          <%= button_to "Logout", destroy_user_session_path, method: :delete %>
+        <% else %>
+          <%= link_to "Login", new_user_session_path %> |
+          <%= link_to "Register", new_user_registration_path %>
+        <% end %>
+      </nav>
+    </header>
+
+    <p style="color: green;"><%= notice %></p>
+    <p style="color: red;"><%= alert %></p>
+
+    <div style="padding: 20px;">
+      <%= yield %>
+    </div>
   </body>
 </html>
